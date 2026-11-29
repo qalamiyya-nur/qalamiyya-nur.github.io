@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>التحقق من الشهادة | أكاديمية قلمية نور</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--ink:#1b2b2a;--ink2:#52625f;--teal:#0f7b6c;--gold:#c9a24a;--page:#fbfaf6;--hair:#e2dfd4;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;line-height:1.8;font-size:17px}
+main{max-width:560px;margin:0 auto;padding:28px 20px 48px}
+h1{font-size:28px;margin:8px 0;line-height:1.4}
+.lead{color:var(--ink2)}
+form{display:flex;gap:10px;margin:20px 0}
+input{flex:1;font:inherit;font-size:18px;padding:10px 14px;border:1px solid var(--hair);border-radius:10px;min-height:48px;direction:ltr;text-align:left;letter-spacing:1px;background:#fff;color:var(--ink)}
+button{font:inherit;background:var(--teal);color:#fff;border:0;border-radius:10px;padding:0 22px;min-height:48px;cursor:pointer}
+.res{display:none;border-radius:12px;padding:16px;border:1px solid var(--hair);background:var(--card)}
+.ok{border-color:var(--teal)}.ok b{color:var(--teal)}
+.no{border-color:#b4533c}.no b{color:#b4533c}
+.res span{display:block;color:var(--ink2);font-size:15px}
+footer{margin-top:36px;color:var(--ink2);font-size:14px;border-top:1px solid var(--hair);padding-top:14px}
+a{color:var(--teal)}
+</style>
+</head>
+<body>
+<main>
+<p><a href="./">← الرجوع للموقع</a></p>
+<h1>التحقق من شهادة</h1>
+<p class="lead">اكتب الرقم التسلسلي المكتوب على الشهادة للتأكد إنها صادرة من أكاديمية قلمية نور.</p>
+<form id="f">
+<input id="s" placeholder="QN-2611-XXXXXX" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="الرقم التسلسلي">
+<button type="submit">تحقق</button>
+</form>
+<div id="r" class="res" role="status" aria-live="polite"></div>
+<footer>الصفحة بتأكد من الرقم التسلسلي بس، ومفيهاش أي بيانات شخصية.</footer>
+</main>
+<script>
+const MONTHS=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
+async function sha(t){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}
+let DB=null;
+async function load(){if(!DB){const r=await fetch("certs.json",{cache:"no-store"});DB=await r.json()}return DB}
+document.getElementById("f").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const v=document.getElementById("s").value.trim().toUpperCase().replace(/\s+/g,"");
+  const r=document.getElementById("r");r.style.display="block";
+  if(!/^QN-\d{4}-[A-Z0-9]{6}$/.test(v)){r.className="res no";r.innerHTML="<b>الرقم مش مكتوب بالشكل الصحيح</b><span>الشكل المطلوب: QN-2611-XXXXXX</span>";return}
+  try{
+    const db=await load();const m=db[await sha(v)];
+    if(m){const [y,mo]=m.split("-");r.className="res ok";r.innerHTML="<b>الشهادة صحيحة</b><span>صادرة من أكاديمية قلمية نور في "+MONTHS[+mo-1]+" "+y+"</span>"}
+    else{r.className="res no";r.innerHTML="<b>الرقم غير موجود في سجل الأكاديمية</b><span>تأكد من كتابته، أو تواصل مع إدارة الأكاديمية عبر تيليجرام.</span>"}
+  }catch(_){r.className="res no";r.innerHTML="<b>تعذر التحقق الآن</b><span>جرّب مرة تانية بعد شوية.</span>"}
+});
+if(location.hash.length>1){document.getElementById("s").value=decodeURIComponent(location.hash.slice(1));document.getElementById("f").requestSubmit()}
+</script>
+</body>
+</html>
