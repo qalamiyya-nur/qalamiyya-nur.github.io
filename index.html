@@ -16,7 +16,7 @@ p{margin:0 0 12px}
 .lead{color:var(--ink2);font-size:18px}
 .hero{width:100%;height:auto;border-radius:14px;margin:16px 0 4px;display:block}
 .cap{font-size:13px;color:var(--ink2)}
-.regbox{background:var(--card);border:1px solid var(--hair);border-radius:12px;padding:18px 16px}.regbox p{margin:0 0 6px}.regbox .cta{margin-top:10px}.chan{margin:14px 0 0!important}.chan a,footer .fl{color:var(--teal);font-weight:700}footer .fl,footer a[href="verify.html"]{display:block;margin-top:8px}
+.regbox{background:var(--card);border:1px solid var(--hair);border-radius:12px;padding:18px 16px}.regbox p{margin:0 0 6px}.regbox .cta{margin-top:10px}.regbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}.regbtns .cta{margin:0}.cta.alt{background:#fff;color:var(--teal);border:2px solid var(--teal);padding:10px 20px}.chan{margin:14px 0 0!important}.chan a,footer .fl{color:var(--teal);font-weight:700}footer .fl,footer a[href="verify.html"]{display:block;margin-top:8px}
 .tabs{display:flex;gap:24px;border-bottom:1px solid var(--hair);margin-bottom:16px}
 .tab{background:none;border:0;font:inherit;color:var(--ink2);padding:10px 0;min-height:44px;cursor:pointer}
 .tab[aria-selected=true]{color:var(--ink);font-weight:600;box-shadow:inset 0 -2px 0 var(--teal)}
@@ -99,7 +99,7 @@ html[lang=en] body{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 <div class="perks" id="perks"></div>
 
 <h2 id="register" data-k="h_reg"></h2>
-<div class="regbox"><p data-k="reg_p"></p><a class="cta" href="https://t.me/QalamiyyaNurbot" target="_blank" rel="noopener" data-k="reg_b"></a><p class="chan"><a href="https://t.me/QalamiyyaNur" target="_blank" rel="noopener" data-k="chan"></a></p><p class="cap" style="margin-top:12px" data-k="reg_n"></p></div>
+<div class="regbox"><p data-k="reg_p"></p><div class="regbtns"><a class="cta" href="https://t.me/QalamiyyaNurbot?start=student" target="_blank" rel="noopener" data-k="reg_b"></a><a class="cta alt" href="https://t.me/QalamiyyaNurbot?start=teacher" target="_blank" rel="noopener" data-k="reg_t"></a></div><p class="chan"><a href="https://t.me/QalamiyyaNur" target="_blank" rel="noopener" data-k="chan"></a></p><p class="cap" style="margin-top:12px" data-k="reg_n"></p></div>
 
 <h2 data-k="h_live"></h2>
 <div class="modes" style="grid-template-columns:1fr">
@@ -169,7 +169,8 @@ lesson_cap:["اضغطوا على أي حرف لتشاهدوا اسمه وصوت�
 h_levels:["المستويات","Levels"],h_faq:["أسئلة سريعة","Quick questions"],
 h_reg:["التسجيل","Register"],
 reg_p:["للتسجيل في حصة تجريبية مجانية، راسلونا على تيليجرام. اكتبوا اسم الطالب وعمره والمسار الذي يناسبكم، وسنتواصل معكم لتحديد موعد الحصة.","To register for a free trial lesson, message us on Telegram. Send the student's name, age, and the track you want, and we will contact you to arrange a time."],
-reg_b:["سجّلوا عبر تيليجرام","Register on Telegram"],
+reg_b:["سجّلوا كطالب","Register as a student"],
+reg_t:["تقدّموا كمعلم","Apply as a teacher"],
 chan:["تابعوا قناتنا على تيليجرام","Follow our Telegram channel"],
 reg_n:["نستخدم بياناتكم فقط للتواصل وتحديد موعد الحصة، ولا تظهر على الموقع ولا نشاركها مع أحد. ويمكنكم طلب تصحيحها أو حذفها بالرد علينا على تيليجرام. وللطلاب دون ١٨ سنة يراسلنا ولي الأمر.","We use your details only to contact you and arrange the lesson. They are never shown on the site or shared. You can ask to correct or delete them by replying to us on Telegram. For students under 18, a parent or guardian should write to us."],
 foot:["أكاديمية قلمية نور | Qalamiyya Nur Academy.","Qalamiyya Nur Academy."],
