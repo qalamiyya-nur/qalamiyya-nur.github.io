@@ -102,9 +102,6 @@ html[lang=en] body{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 <div class="mode"><b data-k="live_b"></b><span data-k="live_s"></span></div>
 </div>
 
-<h2 data-k="h_flow"></h2>
-<div id="flow"></div>
-
 <h2 data-k="h_eval"></h2>
 <p data-k="eval_p"></p>
 <div id="evalrows"></div>
@@ -146,40 +143,35 @@ var N=['١','٢','٣','٤'];
 function T(a,e){return L==='ar'?a:e}
 var S={
 title:["أكاديمية قلمية نور","Qalamiyya Nur Academy"],
-lead:["تعليم القرآن الكريم واللغة العربية لغير الناطقين بها، من الحرف الأول حتى القراءة والتلاوة بثقة.","Learn the Qur'an and the Arabic language as a non-native speaker, from the first letter to confident reading and recitation."],
-cta:["تعرّف على الحصة التجريبية","See the free trial session"],
+lead:["نعلّمكم القرآن الكريم واللغة العربية لغير الناطقين بها، من الحرف الأول حتى القراءة والتلاوة بثقة وطمأنينة.","Learn the Qur'an and the Arabic language as a non-native speaker, from the first letter to confident reading and recitation."],
+cta:["تعرّفوا على الحصة التجريبية","See the free trial session"],
 illus:["رسم توضيحي.","Illustration."],
 h_prog:["البرامج","Programs"],t_quran:["القرآن الكريم","The Qur'an"],t_arabic:["اللغة العربية","Arabic language"],
 h_place:["الحصة التجريبية","Free trial session"],h_perks:["مميزات الأكاديمية","Why choose the academy"],
 h_live:["حصص مباشرة","Live sessions"],
 live_b:["حصص مباشرة","Live sessions"],
-live_s:["مع معلم متخصص عبر الإنترنت، تتكلم وتسأل وتُصحَّح لك القراءة في وقتها.","With a specialist teacher online. You speak, ask questions, and get your reading corrected on the spot."],
-h_flow:["الحصة بتمشي إزاي","How a session works"],
+live_s:["مع معلم متخصص عبر الإنترنت، تتحدثون وتسألون وتُصحَّح لكم القراءة في وقتها.","With a specialist teacher online. You speak, ask questions, and get your reading corrected on the spot."],
 h_eval:["تقييم الطالب","Student assessment"],
-eval_p:["نتابع تقدم كل طالب بتقييم واضح ومنتظم، حتى تعرف أين وصلت وما الخطوة التالية.","We follow each student's progress with clear, regular assessment, so you know where you stand and what comes next."],
+eval_p:["نتابع تقدّم كل طالب بتقييم واضح ومنتظم، لتعرفوا أين وصل وما الخطوة التالية.","We follow each student's progress with clear, regular assessment, so you know where you stand and what comes next."],
 eval_cap:["نموذج توضيحي لتقرير التقييم (ليس لطالب حقيقي):","Sample assessment report (not a real student):"],
 h_wird:["الورد القرآني","Daily Qur'an portion (wird)"],
-wird_p:["يحدد المعلم لكل طالب وِرداً يومياً يناسب مستواه، ويكون أمام المعلم في كل حصة ليتابع عليه الطالب ويسمّعه.","The teacher sets each student a daily portion that fits their level. It is in front of the teacher in every session, so the student recites it and is followed up."],
+wird_p:["يحدد المعلم لكل طالب وِرداً يومياً يناسب مستواه، ويكون أمام المعلم في كل حصة ليتابعه مع الطالب ويستمع إلى تسميعه.","The teacher sets each student a daily portion that fits their level. It is in front of the teacher in every session, so the student recites it and is followed up."],
 wird_cap:["نموذج توضيحي للورد (ليس لطالب حقيقي):","Sample portion (not a real student):"],
 h_books:["الكتب","Books"],
-books_p:["كتب ومناهج معروفة نرشحها للدارسين. لا نرفع نسخاً من هذه الكتب على الموقع، ويحصل الطالب على نسخته الأصلية من الناشر أو المكتبات. ويحدد المعلم الكتاب المناسب لكل طالب بعد الحصة التجريبية.","Well-known books and curricula we recommend to learners. We do not upload copies of these books to the site. Students get their own original copy from the publisher or from bookshops. The teacher picks the right book for each student after the trial session."],
+books_p:["كتب ومناهج معروفة نرشحها للدارسين. لا نرفع نسخاً من هذه الكتب على الموقع، ويمكن للطالب الحصول على نسخته الأصلية من الناشر أو المكتبات. ويحدد المعلم الكتاب المناسب لكل طالب بعد الحصة التجريبية.","Well-known books and curricula we recommend to learners. We do not upload copies of these books to the site. Students get their own original copy from the publisher or from bookshops. The teacher picks the right book for each student after the trial session."],
 b_h1:["القرآن الكريم","The Qur'an"],b_h2:["اللغة العربية لغير الناطقين بها","Arabic for non-native speakers"],
 h_lesson:["درس تجريبي: أول الحروف","Trial lesson: the first letters"],
-lesson_cap:["اضغط على أي حرف لتشاهد اسمه وصوته ومثالاً عليه.","Tap any letter to see its name, its sound, and an example."],
+lesson_cap:["اضغطوا على أي حرف لتشاهدوا اسمه وصوته ومثالاً عليه.","Tap any letter to see its name, its sound, and an example."],
 h_levels:["المستويات","Levels"],h_faq:["أسئلة سريعة","Quick questions"],
 foot:["أكاديمية قلمية نور | Qalamiyya Nur Academy. طرق التسجيل والتواصل ستُضاف هنا قريباً.","Qalamiyya Nur Academy. Ways to register and get in touch will be added here soon."],
 verify:["تحقق من شهادة","Verify a certificate"]
 };
-var flow=[["حصة تجريبية مباشرة مجانية في البداية، ليبدأ الطالب من مكانه الصحيح.","A free live trial session at the start, so the student begins in the right place."],
-["حصة مباشرة مع معلم متخصص في تعليم غير الناطقين بالعربية.","A live session with a teacher who specializes in teaching non-native Arabic speakers."],
-["تدريب تفاعلي بعد الحصة: حروف، كلمات، واستماع.","Interactive practice after the session: letters, words, and listening."],
-["مراجعة دورية وتقييم، وتقرير يوضح التقدم خطوة بخطوة.","Regular review and assessment, with a report showing progress step by step."]];
-var evalr=[["تقرير بعد كل حصة","Report after every session","ملخص قصير من المعلم: ما تم في الحصة، نقاط القوة، وما يحتاج مراجعة.","A short summary from the teacher: what was covered, strengths, and what needs review."],
-["ثلاثة تقييمات في كل مستوى","Three assessments in every level","تقييم في بداية المستوى، وتقييم في منتصفه، وتقييم في نهايته، في القراءة والنطق والحفظ والفهم والالتزام.","One at the start of the level, one in the middle, and one at the end, covering reading, pronunciation, memorization, understanding, and commitment."],
+var evalr=[["تقرير بعد كل حصة","Report after every session","ملخص قصير من المعلم: ما تم في الحصة، ونقاط القوة، وما يحتاج إلى مراجعة.","A short summary from the teacher: what was covered, strengths, and what needs review."],
+["ثلاثة تقييمات في كل مستوى","Three assessments in every level","تقييم في بداية المستوى، وآخر في منتصفه، وثالث في نهايته، يشمل القراءة والنطق والحفظ والفهم والالتزام.","One at the start of the level, one in the middle, and one at the end, covering reading, pronunciation, memorization, understanding, and commitment."],
 ["إعادة اختبار المستوى","Level retest","في نهاية المستوى يعاد الاختبار مع تسميع مباشر للانتقال إلى المستوى التالي.","At the end of the level the test is repeated, with a live recitation, to move to the next level."]];
 var m3=[["بداية المستوى","Start of level","نعرف نقطة الانطلاق.","We find the starting point."],["منتصف المستوى","Middle of level","نقيس التقدم ونعدّل الخطة.","We measure progress and adjust the plan."],["نهاية المستوى","End of level","نحسم الانتقال للمستوى التالي.","We decide on moving to the next level."]];
 var evt=[[["المحور","التقدير","ملاحظة المعلم"],["Area","Grade","Teacher's note"]],
-[["القراءة","جيد جداً","تقرأ الكلمات القصيرة بثقة."],["Reading","Very good","Reads short words with confidence."]],
+[["القراءة","جيد جداً","قراءة الكلمات القصيرة بثقة."],["Reading","Very good","Reads short words with confidence."]],
 [["النطق","جيد","تدريب إضافي على الحروف المتشابهة."],["Pronunciation","Good","Extra practice on similar letters."]],
 [["الحفظ","جيد جداً","مراجعة السورة السابقة قبل الجديدة."],["Memorization","Very good","Review the previous surah before the new one."]],
 [["الفهم","جيد","مفردات جديدة كل أسبوع."],["Understanding","Good","New vocabulary every week."]],
@@ -202,9 +194,9 @@ var levels=[["مبتدئ","Beginner","الحروف والأصوات وكلمات
 ["أساسي","Elementary","جمل بسيطة، تعريف بالنفس، وقراءة نصوص قصيرة.","Simple sentences, introducing yourself, and reading short texts."],
 ["متوسط","Intermediate","محادثة أطول، نصوص متنوعة، وقواعد تخدم الكلام.","Longer conversation, varied texts, and grammar that supports speaking."],
 ["متقدم","Advanced","طلاقة في التعبير وفهم نصوص أصيلة، مع تلاوة متقنة لمن يريد.","Fluent expression and understanding of authentic texts, with polished recitation for those who want it."]];
-var faq=[["أنا لا أعرف أي عربية، هل أبدأ من الصفر؟","I don't know any Arabic. Can I start from zero?","نعم. البرنامج مصمم لمن لا يعرف حرفاً واحداً: تبدأ بالحروف والأصوات، وتتدرج حتى القراءة والمحادثة.","Yes. The program is built for people who know not a single letter: you start with letters and sounds and build up to reading and conversation."],
-["هل الحصص مباشرة؟","Are the sessions live?","نعم. كل الحصص مباشرة مع معلم عبر الإنترنت.","Yes. All sessions are live with a teacher, online."],
-["كيف أعرف مستواي؟","How do I find my level?","الحصة التجريبية المباشرة المجانية تحدد مستواك ومن أين سنبدأ، ويصلك تقرير مبدئي بذلك.","The free live trial session finds your level and where we will start, and you get an initial report on it."]];
+var faq=[["لا أعرف أي عربية، هل يمكنني البدء من الصفر؟","I don't know any Arabic. Can I start from zero?","نعم. البرنامج مصمم لمن لا يعرف حرفاً واحداً: تبدؤون بالحروف والأصوات، ثم تتدرجون حتى القراءة والمحادثة.","Yes. The program is built for people who know not a single letter: you start with letters and sounds and build up to reading and conversation."],
+["هل الحصص مباشرة؟","Are the sessions live?","نعم. جميع الحصص مباشرة مع معلم عبر الإنترنت.","Yes. All sessions are live with a teacher, online."],
+["كيف أعرف مستواي؟","How do I find my level?","الحصة التجريبية المباشرة المجانية تحدد المستوى ونقطة البداية، ويصلكم تقرير مبدئي بذلك.","The free live trial session finds your level and where we will start, and you get an initial report on it."]];
 var programs=[
 {intro:["برنامج متدرج يوصل الطالب من أول حرف إلى التلاوة الصحيحة والحفظ.","A graded program that takes the student from the first letter to correct recitation and memorization."],
 rows:[[["القاعدة النورانية","مدخل للمبتدئين: الحروف والحركات والتهجي الصحيح."],["Al-Qa'ida al-Nuraniyya","An entry point for beginners: letters, vowel marks, and correct spelling out."]],
@@ -219,10 +211,10 @@ rows:[[["الحروف والأصوات","نطق صحيح من أول يوم، م
 [["القواعد بشكل عملي","القاعدة تُشرح من خلال الاستخدام، لا حفظاً مجرداً."],["Practical grammar","Rules are explained through use, not abstract memorization."]]],
 facts:[[["البداية","من الصفر تماماً"],["Start","From absolute zero"]],[["لغة الشرح","العربية مع الإنجليزية عند الحاجة"],["Language of instruction","Arabic with English when needed"]],[["التدريب","تمارين تفاعلية بعد كل درس"],["Practice","Interactive exercises after every lesson"]]]}];
 var letters=[["ا","ألف (alif)","Alif (alif)","صوت ألف ممدود مثل a في father","A long a sound, like a in father","أَسَد: lion"],["ب","باء (bā')","Ba (bā')","صوت واضح مثل b في book","A clear sound like b in book","بَاب: door"],["ت","تاء (tā')","Ta (tā')","صوت واضح مثل t في table","A clear sound like t in table","تَمْر: dates"],["ث","ثاء (thā')","Tha (thā')","مثل th في three","Like th in three","ثَوْب: garment"]];
-var trial=[["حصة تجريبية مباشرة مجانية لتحديد مستوى الطالب","A free live trial session to find the student's level"],
-["تقرير مبدئي يوضح المستوى ومن أين سنبدأ","An initial report showing the level and where we will start"],
-["تحديد المنهج والجدول المناسب للطالب","Choosing the curriculum and schedule that suit the student"]];
-var perks=[["أوقات مرنة","Flexible times"],["من عمر 6 سنوات فأكثر","Ages 6 and up"],["للأطفال والنساء والرجال","For children, women, and men"],["أسعار مناسبة","Affordable prices"],["طرق دفع متاحة بسهولة","Easy payment options"],["معلمين ومعلمات على أعلى مستوى","Top-level male and female teachers"]];
+var trial=[["حصة تجريبية مباشرة مجانية نتعرّف فيها على مستوى الطالب","A free live trial session to find the student's level"],
+["تقرير مبدئي يبيّن المستوى ونقطة البداية المناسبة","An initial report showing the level and where we will start"],
+["نختار معكم المنهج والجدول الأنسب للطالب","Choosing the curriculum and schedule that suit the student"]];
+var perks=[["أوقات مرنة تناسبكم","Flexible times"],["من عمر 6 سنوات فأكثر","Ages 6 and up"],["للأطفال والنساء والرجال","For children, women, and men"],["أسعار مناسبة","Affordable prices"],["طرق دفع ميسّرة","Easy payment options"],["معلمون ومعلمات على أعلى مستوى","Top-level male and female teachers"]];
 var curP=0,curL=0;
 function el(i){return document.getElementById(i)}
 function rowsHTML(a,hasBold){var h='';a.forEach(function(r,k){h+='<div class="row"><div class="num">'+(L==='ar'?N[k]:(k+1))+'</div><div><b>'+(L==='ar'?r[0]:r[1])+'</b><span>'+(L==='ar'?r[2]:r[3])+'</span></div></div>'});return h}
@@ -246,7 +238,7 @@ document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr
 document.title=L==='ar'?"أكاديمية قلمية نور | Qalamiyya Nur Academy | تعليم القرآن الكريم واللغة العربية لغير الناطقين بها":"Qalamiyya Nur Academy | Learn the Qur'an and Arabic as a non-native speaker";
 var ks=document.querySelectorAll('[data-k]');for(var i=0;i<ks.length;i++)ks[i].textContent=S[ks[i].getAttribute('data-k')][a];
 el('langbtn').textContent=L==='ar'?'English':'العربية';
-var h='';flow.forEach(function(r,k){h+='<div class="row"><div class="num">'+(a?(k+1):N[k])+'</div><div>'+r[a]+'</div></div>'});el('flow').innerHTML=h;
+var h='';
 el('evalrows').innerHTML=rowsHTML(evalr);
 h='';m3.forEach(function(r){h+='<div class="mode"><b>'+r[a?1:0]+'</b><span>'+r[a?3:2]+'</span></div>'});el('evalm3').innerHTML=h;
 el('evaltab').innerHTML=tableHTML(evt);el('wirdrows').innerHTML=rowsHTML(wirdr);el('wirdtab').innerHTML=wirdTable();
