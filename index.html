@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Qalamiyya Nur Academy</title>
-<meta name="description" content="Qalamiyya Nur Academy: live online sessions teaching the Qur'an and Arabic to non-native speakers, from zero to mastery.">
+<meta name="description" content="Qalamiyya Nur Academy: live online Arabic for non-native speakers (children, teens, and adults), the Qur'an for children, and training courses in psychology and education.">
 <meta name="copyright" content="© 2026 Qalamiyya Nur Academy. All rights reserved.">
 <style>
 :root{--ink:#1b2b2a;--ink2:#52625f;--teal:#0f7b6c;--page:#fbfaf6;--hair:#e2dfd4;--card:#fff}
@@ -90,8 +90,8 @@ html[lang=en] body{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 
 <h2 data-k="h_prog"></h2>
 <div class="tabs" role="tablist">
-<button class="tab" role="tab" id="t0" aria-selected="true" data-k="t_quran"></button>
-<button class="tab" role="tab" id="t1" aria-selected="false" data-k="t_arabic"></button>
+<button class="tab" role="tab" id="t0" aria-selected="true" data-k="t_tr1"></button>
+<button class="tab" role="tab" id="t1" aria-selected="false" data-k="t_tr2"></button>
 </div>
 <div id="program"></div>
 
@@ -145,14 +145,14 @@ html[lang=en] body{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 
 <script>
 var L=(location.hash==='#ar')?'ar':'en';
-var N=['١','٢','٣','٤'];
+var N=['١','٢','٣','٤','٥','٦','٧','٨'];
 function T(a,e){return L==='ar'?a:e}
 var S={
 title:["أكاديمية قلمية نور","Qalamiyya Nur Academy"],
-lead:["نعلّمكم القرآن الكريم واللغة العربية لغير الناطقين بها، من الحرف الأول حتى القراءة والتلاوة بثقة وطمأنينة.","Learn the Qur'an and the Arabic language as a non-native speaker, from the first letter to confident reading and recitation."],
+lead:["اللغة العربية لغير الناطقين بها للأطفال والمراهقين والكبار، من الحرف الأول حتى القراءة والتلاوة بثقة. ودورات تدريبية في علم النفس والتربية.","Arabic for non-native speakers, for children, teens, and adults, from the first letter to confident reading and recitation. And training courses in psychology and education."],
 cta:["تعرّفوا على الحصة التجريبية","See the free trial session"],
 illus:["رسم توضيحي.","Illustration."],
-h_prog:["البرامج","Programs"],t_quran:["القرآن الكريم","The Qur'an"],t_arabic:["اللغة العربية","Arabic language"],
+h_prog:["المسارات","Tracks"],t_tr1:["مسار اللغة العربية لغير الناطقين بها","Arabic for non-native speakers"],t_tr2:["مسار العلوم النفسية والتربوية","Psychological and educational sciences"],
 h_place:["الحصة التجريبية","Free trial session"],h_perks:["مميزات الأكاديمية","Why choose the academy"],
 h_live:["حصص مباشرة","Live sessions"],
 live_b:["حصص مباشرة","Live sessions"],
@@ -165,10 +165,10 @@ wird_p:["يحدد المعلم لكل طالب وِرداً يومياً ينا�
 wird_cap:["نموذج توضيحي للورد (ليس لطالب حقيقي):","Sample portion (not a real student):"],
 h_books:["الكتب","Books"],
 books_p:["كتب ومناهج معروفة نرشحها للدارسين. لا نرفع نسخاً من هذه الكتب على الموقع، ويمكن للطالب الحصول على نسخته الأصلية من الناشر أو المكتبات. ويحدد المعلم الكتاب المناسب لكل طالب بعد الحصة التجريبية.","Well-known books and curricula we recommend to learners. We do not upload copies of these books to the site. Students get their own original copy from the publisher or from bookshops. The teacher picks the right book for each student after the trial session."],
-b_h1:["القرآن الكريم","The Qur'an"],b_h2:["اللغة العربية لغير الناطقين بها","Arabic for non-native speakers"],
+b_h1:["القرآن الكريم (للأطفال)","The Qur'an (children)"],b_h2:["اللغة العربية لغير الناطقين بها","Arabic for non-native speakers"],
 h_lesson:["درس تجريبي: أول الحروف","Trial lesson: the first letters"],
 lesson_cap:["اضغطوا على أي حرف لتشاهدوا اسمه وصوته ومثالاً عليه.","Tap any letter to see its name, its sound, and an example."],
-h_levels:["المستويات","Levels"],h_faq:["أسئلة سريعة","Quick questions"],
+h_levels:["مستويات مسار اللغة العربية","Arabic track levels"],h_faq:["أسئلة سريعة","Quick questions"],
 h_reg:["التسجيل","Register"],
 reg_p:["للتسجيل في حصة تجريبية مجانية، راسلونا على تيليجرام. اكتبوا اسم الطالب وعمره والمسار الذي يناسبكم، وسنتواصل معكم لتحديد موعد الحصة.","To register for a free trial lesson, message us on Telegram. Send the student's name, age, and the track you want, and we will contact you to arrange a time."],
 reg_b:["سجّلوا كطالب","Register as a student"],
@@ -204,26 +204,30 @@ var books1=[["القاعدة النورانية","Al-Qa'ida al-Nuraniyya","ال�
 var books2=[["العربية بين يديك","Al-Arabiyya Bayna Yadayk","عبد الرحمن بن إبراهيم الفوزان وآخرون. سلسلة متدرجة في العربية الفصحى تدمج الاستماع والكلام والقراءة والكتابة.","By Abdulrahman bin Ibrahim Al-Fawzan and others. A graded series in Modern Standard Arabic that combines listening, speaking, reading, and writing.",""],
 ["Al-Kitaab fii Ta\u02bballum al-\u02bfArabiyya","Al-Kitaab fii Ta\u02bballum al-\u02bfArabiyya","سلسلة جامعية بشرح بالإنجليزية.","A university series with explanations in English.","Kristen Brustad, Mahmoud Al-Batal, Abbas Al-Tonsi. Georgetown University Press."],
 ["Madinah Arabic Reader (سلسلة المدينة)","Madinah Arabic Reader","سلسلة قراءة ومفردات وقواعد للمبتدئين.","A reading, vocabulary, and grammar series for beginners.","Dr. V. Abdur Rahim."]];
-var levels=[["مبتدئ","Beginner","الحروف والأصوات وكلمات أساسية من الحياة اليومية.","Letters, sounds, and basic everyday words."],
-["أساسي","Elementary","جمل بسيطة، تعريف بالنفس، وقراءة نصوص قصيرة.","Simple sentences, introducing yourself, and reading short texts."],
-["متوسط","Intermediate","محادثة أطول، نصوص متنوعة، وقواعد تخدم الكلام.","Longer conversation, varied texts, and grammar that supports speaking."],
-["متقدم","Advanced","طلاقة في التعبير وفهم نصوص أصيلة، مع تلاوة متقنة لمن يريد.","Fluent expression and understanding of authentic texts, with polished recitation for those who want it."]];
+var levels=[["A1 مبتدئ","A1 Beginner","الحروف والأصوات وكلمات أساسية من الحياة اليومية.","Letters, sounds, and basic everyday words."],
+["A2 أساسي","A2 Elementary","جمل بسيطة، تعريف بالنفس، وقراءة نصوص قصيرة.","Simple sentences, introducing yourself, and reading short texts."],
+["B1 متوسط","B1 Intermediate","محادثة أطول، نصوص متنوعة، وقواعد تخدم الكلام.","Longer conversation, varied texts, and grammar that supports speaking."],
+["B2 فوق المتوسط","B2 Upper intermediate","التعبير عن الرأي ومناقشة موضوعات مألوفة وفهم نصوص أطول.","Expressing an opinion, discussing familiar topics, and understanding longer texts."],
+["C1 متقدم","C1 Advanced","طلاقة في التعبير وفهم نصوص أصيلة، مع تلاوة متقنة لمن يريد.","Fluent expression and understanding of authentic texts, with polished recitation for those who want it."],
+["C2 إتقان","C2 Proficiency","إتقان قريب من أهل اللغة: فهم ما يُقرأ ويُسمع والتعبير بدقة.","Near-native mastery: understanding what is read and heard, and expressing it precisely."]];
 var faq=[["لا أعرف أي عربية، هل يمكنني البدء من الصفر؟","I don't know any Arabic. Can I start from zero?","نعم. البرنامج مصمم لمن لا يعرف حرفاً واحداً: تبدؤون بالحروف والأصوات، ثم تتدرجون حتى القراءة والمحادثة.","Yes. The program is built for people who know not a single letter: you start with letters and sounds and build up to reading and conversation."],
 ["هل الحصص مباشرة؟","Are the sessions live?","نعم. جميع الحصص مباشرة مع معلم عبر الإنترنت.","Yes. All sessions are live with a teacher, online."],
-["كيف أعرف مستواي؟","How do I find my level?","الحصة التجريبية المباشرة المجانية تحدد المستوى ونقطة البداية، ويصلكم تقرير مبدئي بذلك.","The free live trial session finds your level and where we will start, and you get an initial report on it."]];
+["كيف أعرف مستواي؟","How do I find my level?","الحصة التجريبية المباشرة المجانية تحدد المستوى ونقطة البداية، ويصلكم تقرير مبدئي بذلك.","The free live trial session finds your level and where we will start, and you get an initial report on it."],
+["هل يوجد مسار للكبار؟","Is there a track for adults?","نعم. مسار اللغة العربية للأطفال والمراهقين والكبار، ومسار العلوم النفسية والتربوية دورات تدريبية للمعلمين وأولياء الأمور.","Yes. The Arabic track is for children, teens, and adults. The psychological and educational sciences track is training courses for teachers and parents."]];
 var programs=[
-{intro:["برنامج متدرج يوصل الطالب من أول حرف إلى التلاوة الصحيحة والحفظ.","A graded program that takes the student from the first letter to correct recitation and memorization."],
-rows:[[["القاعدة النورانية","مدخل للمبتدئين: الحروف والحركات والتهجي الصحيح."],["Al-Qa'ida al-Nuraniyya","An entry point for beginners: letters, vowel marks, and correct spelling out."]],
-[["التلاوة والتجويد","تصحيح النطق وأحكام التجويد الأساسية مع معلم."],["Recitation and tajweed","Pronunciation correction and the basic tajweed rules with a teacher."]],
-[["الحفظ المتدرج","حفظ قصار السور بجدول ثابت ومراجعة مستمرة."],["Gradual memorization","Memorizing the short surahs on a fixed schedule with ongoing review."]],
-[["فهم المعاني","معاني الكلمات والآيات المحفوظة بشكل مبسط."],["Understanding the meanings","The meanings of the words and verses memorized, in a simple way."]]],
-facts:[[["البداية","من الصفر تماماً"],["Start","From absolute zero"]],[["شكل الحصة","مباشرة"],["Session format","Live"]],[["المتابعة","تقرير قصير بعد كل حصة"],["Follow-up","A short report after every session"]]]},
-{intro:["عربية عملية للحياة والقراءة، مشروحة خطوة بخطوة لغير الناطقين بها.","Practical Arabic for daily life and reading, explained step by step for non-native speakers."],
+{intro:["مسار واحد للغة العربية لغير الناطقين بها، للأطفال والمراهقين والكبار، من أول حرف حتى القراءة والتلاوة بثقة.","One Arabic track for non-native speakers, for children, teens, and adults, from the first letter to confident reading and recitation."],
 rows:[[["الحروف والأصوات","نطق صحيح من أول يوم، مع تدريب على الحروف المتشابهة."],["Letters and sounds","Correct pronunciation from day one, with practice on similar letters."]],
 [["المحادثة اليومية","جمل ومواقف حقيقية: التعريف بالنفس، السؤال، الشراء."],["Everyday conversation","Real sentences and situations: introducing yourself, asking, shopping."]],
 [["القراءة والكتابة","قراءة نصوص قصيرة وكتابة جمل بسيطة بخط واضح."],["Reading and writing","Reading short texts and writing simple sentences in clear script."]],
-[["القواعد بشكل عملي","القاعدة تُشرح من خلال الاستخدام، لا حفظاً مجرداً."],["Practical grammar","Rules are explained through use, not abstract memorization."]]],
-facts:[[["البداية","من الصفر تماماً"],["Start","From absolute zero"]],[["لغة الشرح","العربية مع الإنجليزية عند الحاجة"],["Language of instruction","Arabic with English when needed"]],[["التدريب","تمارين تفاعلية بعد كل درس"],["Practice","Interactive exercises after every lesson"]]]}];
+[["القواعد بشكل عملي","القاعدة تُشرح من خلال الاستخدام، لا حفظاً مجرداً."],["Practical grammar","Rules are explained through use, not abstract memorization."]],
+[["القرآن والمحتوى الإسلامي (للأطفال)","القاعدة النورانية والتلاوة والتجويد، والحفظ بالجزء، ومعاني الكلمات المحفوظة."],["Qur'an and Islamic content (children)","Al-Qa'ida al-Nuraniyya, recitation and tajweed, memorization juz by juz, and the meanings of what is memorized."]]],
+facts:[[["الأعمار","من 6 سنوات فأكثر: أطفال ومراهقون وكبار"],["Ages","6 and up: children, teens, and adults"]],[["المستويات","من A1 إلى C2"],["Levels","A1 to C2"]],[["لغة الشرح","العربية مع الإنجليزية عند الحاجة"],["Language of instruction","Arabic with English when needed"]]]},
+{intro:["دورات تدريبية في علم النفس والتربية: تنشئة الطفل والتربية الخاصة، للمعلمين وأولياء الأمور.","Training courses in psychology and education: child upbringing and special education, for teachers and parents."],
+rows:[[["علم نفس الطفل","مراحل النمو والاحتياجات النفسية في كل مرحلة."],["Child psychology","Stages of development and the needs of each stage."]],
+[["تنشئة الطفل","أساليب تربوية عملية للتعامل اليومي مع الطفل."],["Child upbringing","Practical approaches for everyday life with a child."]],
+[["التربية الخاصة","دعم الأطفال ذوي الاحتياجات التعليمية الخاصة."],["Special education","Supporting children with special educational needs."]],
+[["تطبيقات عملية","مواقف من البيت والمدرسة، ومناقشة الحلول."],["Practical application","Situations from home and school, and discussing solutions."]]],
+facts:[[["شكل الدورة","مباشرة عبر الإنترنت"],["Course format","Live, online"]],[["لمن","معلمون وأولياء أمور"],["Who it is for","Teachers and parents"]]]}];
 var letters=[["ا","ألف (alif)","Alif (alif)","صوت ألف ممدود مثل a في father","A long a sound, like a in father","أَسَد: lion"],["ب","باء (bā')","Ba (bā')","صوت واضح مثل b في book","A clear sound like b in book","بَاب: door"],["ت","تاء (tā')","Ta (tā')","صوت واضح مثل t في table","A clear sound like t in table","تَمْر: dates"],["ث","ثاء (thā')","Tha (thā')","مثل th في three","Like th in three","ثَوْب: garment"]];
 var trial=[["حصة تجريبية مباشرة مجانية نتعرّف فيها على مستوى الطالب","A free live trial session to find the student's level"],
 ["تقرير مبدئي يبيّن المستوى ونقطة البداية المناسبة","An initial report showing the level and where we will start"],
