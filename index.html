@@ -17,6 +17,7 @@ p{margin:0 0 12px}
 .lead{color:var(--ink2);font-size:18px}
 .hero{width:100%;height:auto;border-radius:14px;margin:16px 0 4px;display:block}
 .cap{font-size:13px;color:var(--ink2)}
+.prfree{font-weight:700;color:var(--teal);margin:0 0 4px}
 .regbox{background:var(--card);border:1px solid var(--hair);border-radius:12px;padding:18px 16px}.regbox p{margin:0 0 6px}.regbox .cta{margin-top:10px}.regbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}.regbtns .cta{margin:0}.cta.alt{background:#fff;color:var(--teal);border:2px solid var(--teal);padding:10px 20px}.chan{margin:14px 0 0!important}.chan a,footer .fl{color:var(--teal);font-weight:700}footer .fl,footer a[href="verify.html"]{display:block;margin-top:8px}#rightslink{display:block;margin-top:8px;color:var(--teal);font-weight:700}.cr{display:block;margin-top:10px;font-size:13px;color:var(--ink2)}
 .tabs{display:flex;gap:24px;border-bottom:1px solid var(--hair);margin-bottom:16px}
 .tab{background:none;border:0;font:inherit;color:var(--ink2);padding:10px 0;min-height:44px;cursor:pointer}
@@ -99,6 +100,12 @@ html[lang=en] body{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 <div id="trial"></div>
 <div class="perks" id="perks"></div>
 
+<h2 id="prices" data-k="h_pr"></h2>
+<p data-k="pr_free" class="prfree"></p>
+<table class="eval" id="prt1"></table>
+<table class="eval" id="prt2"></table>
+<p class="cap" style="margin-top:12px" data-k="pr_pay"></p>
+
 <h2 id="register" data-k="h_reg"></h2>
 <div class="regbox"><p data-k="reg_p"></p><div class="regbtns"><a class="cta" href="https://t.me/QalamiyyaNurbot?start=student" target="_blank" rel="noopener" data-k="reg_b"></a><a class="cta alt" href="https://t.me/QalamiyyaNurbot?start=teacher" target="_blank" rel="noopener" data-k="reg_t"></a></div><p class="chan"><a href="https://t.me/QalamiyyaNur" target="_blank" rel="noopener" data-k="chan"></a></p><p class="cap" style="margin-top:12px" data-k="reg_n"></p></div>
 
@@ -169,6 +176,9 @@ b_h1:["القرآن الكريم (للأطفال)","The Qur'an (children)"],b_h2
 h_lesson:["درس تجريبي: أول الحروف","Trial lesson: the first letters"],
 lesson_cap:["اضغطوا على أي حرف لتشاهدوا اسمه وصوته ومثالاً عليه.","Tap any letter to see its name, its sound, and an example."],
 h_levels:["مستويات مسار اللغة العربية","Arabic track levels"],h_faq:["أسئلة سريعة","Quick questions"],
+h_pr:["الأسعار","Prices"],
+pr_free:["الحصة التجريبية مجانية.","The trial lesson is free."],
+pr_pay:["الأسعار بالجنيه المصري للمقيمين في مصر، ويكون الدفع عبر إنستا باي أو فودافون كاش أو تحويل بنكي.","Egyptian pound prices are for residents of Egypt. Payment is by InstaPay, Vodafone Cash, or bank transfer."],
 h_reg:["التسجيل","Register"],
 reg_p:["للتسجيل في حصة تجريبية مجانية، راسلونا على تيليجرام. اكتبوا اسم الطالب وعمره والمسار الذي يناسبكم، وسنتواصل معكم لتحديد موعد الحصة.","To register for a free trial lesson, message us on Telegram. Send the student's name, age, and the track you want, and we will contact you to arrange a time."],
 reg_b:["سجّلوا كطالب","Register as a student"],
@@ -235,6 +245,16 @@ var trial=[["حصة تجريبية مباشرة مجانية نتعرّف فيه
 var perks=[["أوقات مرنة تناسبكم","Flexible times"],["من عمر 6 سنوات فأكثر","Ages 6 and up"],["للأطفال والنساء والرجال","For children, women, and men"],["أسعار مناسبة","Affordable prices"],["طرق دفع ميسّرة","Easy payment options"],["معلمون ومعلمات على أعلى مستوى","Top-level male and female teachers"]];
 var curP=0,curL=0;
 function el(i){return document.getElementById(i)}
+var PR1=[[["مدة الحصة","بالدولار","بالجنيه المصري"],["Lesson length","In USD","In EGP (Egypt)"]],
+[["30 دقيقة","$4","125"],["30 minutes","$4","125"]],
+[["40 دقيقة","$6","190"],["40 minutes","$6","190"]],
+[["60 دقيقة","$8","250"],["60 minutes","$8","250"]]];
+var PR2=[[["الباقة","بالدولار","بالجنيه المصري"],["Package","In USD","In EGP (Egypt)"]],
+[["8 حصص (60 دقيقة للحصة)","$60","1,850"],["8 lessons (60 minutes each)","$60","1,850"]],
+[["12 حصة (60 دقيقة للحصة)","$90","2,750"],["12 lessons (60 minutes each)","$90","2,750"]]];
+function prT(id,d){var a=L==='ar'?0:1,h='';d.forEach(function(r,i){var c=i?r[a]:d[0][a];h+='<tr>'+c.map(function(x){return i?'<td>'+x+'</td>':'<th>'+x+'</th>'}).join('')+'</tr>'});el(id).innerHTML=h}
+function prAll(){prT('prt1',PR1);prT('prt2',PR2)}
+
 function rowsHTML(a,hasBold){var h='';a.forEach(function(r,k){h+='<div class="row"><div class="num">'+(L==='ar'?N[k]:(k+1))+'</div><div><b>'+(L==='ar'?r[0]:r[1])+'</b><span>'+(L==='ar'?r[2]:r[3])+'</span></div></div>'});return h}
 function tableHTML(t){var h='<tr>';t[0][L==='ar'?0:1].forEach(function(c){h+='<th>'+c+'</th>'});h+='</tr>';
 for(var i=1;i<t.length;i++){var r=t[i][L==='ar'?0:1];h+='<tr><td>'+r[0]+'</td><td><span class="pill">'+(r.length==3&&t===evt?r[1]:r[1])+'</span></td><td>'+r[2]+'</td></tr>'}return h}
@@ -251,7 +271,7 @@ el('ld').innerHTML=a?('<div><b>Name:</b> '+l[2]+'</div><div><b>Sound:</b> '+l[4]
 var bs=document.querySelectorAll('.letter');for(var k=0;k<bs.length;k++)bs[k].setAttribute('aria-pressed',k===i)}
 var box=el('letters');
 letters.forEach(function(l,i){var b=document.createElement('button');b.className='letter';b.textContent=l[0];b.onclick=function(){showLetter(i)};box.appendChild(b)});
-function render(){var a=L==='ar'?0:1;
+function render(){var a=L==='ar'?0:1;prAll();
 document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';
 document.title=L==='ar'?"أكاديمية قلمية نور | Qalamiyya Nur Academy | تعليم القرآن الكريم واللغة العربية لغير الناطقين بها":"Qalamiyya Nur Academy | Learn the Qur'an and Arabic as a non-native speaker";
 var ks=document.querySelectorAll('[data-k]');for(var i=0;i<ks.length;i++)ks[i].textContent=S[ks[i].getAttribute('data-k')][a];
